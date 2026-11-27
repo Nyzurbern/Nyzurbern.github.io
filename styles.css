@@ -1,4 +1,4 @@
-html {
+* {
     scroll-behavior: smooth;
 }
 
@@ -455,10 +455,6 @@ p {
 .contact-icon:hover {
     filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.9));
     transform: scale(1.1);
-}
-
-contact-title {
-    text-align: center;
 }
 
 @media (max-width: 600px) {
